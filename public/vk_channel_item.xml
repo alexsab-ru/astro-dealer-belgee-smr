@@ -122,6 +122,30 @@
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
+    <id>Y4K8622Z3TBB01833</id>
+    <link>https://belgee-smr.ru/cars/belgee-x50-i-facelift-15-at-122-hp-active-4wd-black-2026/</link>
+    <brand>Belgee</brand>
+    <model>X50, I Рестайлинг</model>
+    <year>2026</year>
+    <title>Belgee X50, I Рестайлинг Актив 2026</title>
+    <image_link>https://img.upspace.ru/cars/belgee-smr.ru/new/Y4K8622Z3TBB01833/0/full.webp?v=6949348143be</image_link>
+    <price>2199990 RUB</price>
+    <sale_price>1800000 RUB</sale_price>
+    <min_price>1800000 RUB</min_price>
+    <max_price>2199990 RUB</max_price>
+    <state_of_vehicle>new</state_of_vehicle>
+    <description>Автомобиль Belgee X50, I Рестайлинг, Актив, 1.5 AT (122 л.с.), 2026 г.</description>
+    <exterior_color>Черный</exterior_color>
+    <mileage>
+      <value>2</value>
+      <unit>KM</unit>
+    </mileage>
+    <body_style>suv</body_style>
+    <vin>Y4K8622Z3TBB01833</vin>
+    <availability>в наличии</availability>
+    <vehicle_type>car_truck</vehicle_type>
+  </item>
+  <item>
     <id>Y4K8622Z4TB941116</id>
     <link>https://belgee-smr.ru/cars/belgee-x50-plus-15-amt-147-hp-style-white-2026/</link>
     <brand>Belgee</brand>
@@ -434,13 +458,37 @@
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
+    <id>Y4K86C2Z1TB953794</id>
+    <link>https://belgee-smr.ru/cars/belgee-x50-plus-15-amt-147-hp-style-grey-2026/</link>
+    <brand>Belgee</brand>
+    <model>X50+</model>
+    <year>2026</year>
+    <title>Belgee X50+ Стиль 2026</title>
+    <image_link>https://img.upspace.ru/cars/belgee-smr.ru/new/Y4K86C2Z1TB953794/0/full.webp?v=4379d7e4ddc6</image_link>
+    <price>2509990 RUB</price>
+    <sale_price>2020000 RUB</sale_price>
+    <min_price>2020000 RUB</min_price>
+    <max_price>2509990 RUB</max_price>
+    <state_of_vehicle>new</state_of_vehicle>
+    <description>Автомобиль Belgee X50+, Стиль, 1.5 AMT (147 л.с.), 2026 г.</description>
+    <exterior_color>Серый</exterior_color>
+    <mileage>
+      <value>1</value>
+      <unit>KM</unit>
+    </mileage>
+    <body_style>suv</body_style>
+    <vin>Y4K86C2Z1TB953794</vin>
+    <availability>на заказ</availability>
+    <vehicle_type>car_truck</vehicle_type>
+  </item>
+  <item>
     <id>Y4K86C2Z5TB951014</id>
     <link>https://belgee-smr.ru/cars/belgee-x50-plus-15-amt-147-hp-prestige-grey-2026/</link>
     <brand>Belgee</brand>
     <model>X50+</model>
     <year>2026</year>
     <title>Belgee X50+ Престиж 2026</title>
-    <image_link>https://img.upspace.ru/cars/belgee-smr.ru/new/Y4K8622Z3TB950082/0/full.webp?v=3a9c9213fa33</image_link>
+    <image_link>https://img.upspace.ru/cars/belgee-smr.ru/new/Y4K86C2Z5TB951014/0/full.webp?v=d78d95a7f29a</image_link>
     <price>2699990 RUB</price>
     <sale_price>2240000 RUB</sale_price>
     <min_price>2240000 RUB</min_price>
@@ -464,7 +512,7 @@
     <model>X50+</model>
     <year>2026</year>
     <title>Belgee X50+ Престиж 2026</title>
-    <image_link>https://img.upspace.ru/cars/belgee-smr.ru/new/Y4K8622Z3TB950082/0/full.webp?v=3a9c9213fa33</image_link>
+    <image_link>https://img.upspace.ru/cars/belgee-smr.ru/new/Y4K86C2Z6TB950356/0/full.webp?v=02eed82feb7d</image_link>
     <price>2699990 RUB</price>
     <sale_price>2240000 RUB</sale_price>
     <min_price>2240000 RUB</min_price>
@@ -770,7 +818,7 @@
     <model>X50+</model>
     <year>2026</year>
     <title>Belgee X50+ Престиж 2026</title>
-    <image_link>https://img.upspace.ru/cars/belgee-smr.ru/new/Y4K8622Z3TB950082/0/full.webp?v=3a9c9213fa33</image_link>
+    <image_link>https://img.upspace.ru/cars/belgee-smr.ru/new/Y4K86C2Z6TB950356/0/full.webp?v=02eed82feb7d</image_link>
     <price>2699990 RUB</price>
     <sale_price>2240000 RUB</sale_price>
     <min_price>2240000 RUB</min_price>
