@@ -126,10 +126,10 @@
       <year>2026</year>
       <vin>Y4K8622Z2TB941437</vin>
       <price>2799990</price>
-      <sale_price>2340000</sale_price>
+      <sale_price>2270000</sale_price>
       <currency>RUR</currency>
       <owners_number>Не было владельцев</owners_number>
-      <max_benefit>459990</max_benefit>
+      <max_benefit>529990</max_benefit>
       <color>черный</color>
       <availability>В наличии</availability>
       <body_type>Внедорожник</body_type>
@@ -165,14 +165,14 @@
       <year>2026</year>
       <vin>Y4K8622Z3TB950082</vin>
       <price>2699990</price>
-      <sale_price>2240000</sale_price>
+      <sale_price>2230000</sale_price>
       <currency>RUR</currency>
       <owners_number>Не было владельцев</owners_number>
-      <max_benefit>459990</max_benefit>
+      <max_benefit>469990</max_benefit>
       <color>серый</color>
       <availability>В наличии</availability>
       <body_type>Внедорожник</body_type>
-      <run>2</run>
+      <run>3</run>
       <description>Автомобиль Belgee X50+, Престиж, 1.5 AMT (147 л.с.), 2026 г., серый</description>
       <images>
         <image>https://img.upspace.ru/cars/belgee-smr.ru/new/Y4K8622Z3TB950082/0/full.webp?v=3a9c9213fa33</image>
@@ -224,6 +224,8 @@
         <image>https://img.upspace.ru/cars/belgee-smr.ru/new/Y4K8622Z3TBB01833/7/full.webp?v=13860751cf56</image>
         <image>https://img.upspace.ru/cars/belgee-smr.ru/new/Y4K8622Z3TBB01833/8/full.webp?v=9ce2bb5aa276</image>
         <image>https://img.upspace.ru/cars/belgee-smr.ru/new/Y4K8622Z3TBB01833/9/full.webp?v=6929b8009203</image>
+        <image>https://img.upspace.ru/cars/belgee-smr.ru/new/Y4K8622Z3TBB01833/10/full.webp?v=45e8d0ea96a1</image>
+        <image>https://img.upspace.ru/cars/belgee-smr.ru/new/Y4K8622Z3TBB01833/11/full.webp?v=9f9ce2919ae7</image>
       </images>
     </car>
     <car>
@@ -273,10 +275,10 @@
       <year>2026</year>
       <vin>Y4K8622Z5TB942890</vin>
       <price>2799990</price>
-      <sale_price>2340000</sale_price>
+      <sale_price>2270000</sale_price>
       <currency>RUR</currency>
       <owners_number>Не было владельцев</owners_number>
-      <max_benefit>459990</max_benefit>
+      <max_benefit>529990</max_benefit>
       <color>черный</color>
       <availability>В наличии</availability>
       <body_type>Внедорожник</body_type>
@@ -469,10 +471,10 @@
       <year>2026</year>
       <vin>Y4K8622Z8TB942964</vin>
       <price>2799990</price>
-      <sale_price>2340000</sale_price>
+      <sale_price>2270000</sale_price>
       <currency>RUR</currency>
       <owners_number>Не было владельцев</owners_number>
-      <max_benefit>459990</max_benefit>
+      <max_benefit>529990</max_benefit>
       <color>черный</color>
       <availability>В наличии</availability>
       <body_type>Внедорожник</body_type>
@@ -547,10 +549,10 @@
       <year>2026</year>
       <vin>Y4K8622Z9TB940561</vin>
       <price>2699990</price>
-      <sale_price>2240000</sale_price>
+      <sale_price>2230000</sale_price>
       <currency>RUR</currency>
       <owners_number>Не было владельцев</owners_number>
-      <max_benefit>459990</max_benefit>
+      <max_benefit>469990</max_benefit>
       <color>белый</color>
       <availability>В наличии</availability>
       <body_type>Внедорожник</body_type>
@@ -643,6 +645,8 @@
         <image>https://img.upspace.ru/cars/belgee-smr.ru/new/Y4K86C2Z1TB953794/7/full.webp?v=ee26621195c3</image>
         <image>https://img.upspace.ru/cars/belgee-smr.ru/new/Y4K86C2Z1TB953794/8/full.webp?v=6fcf8ed7cafb</image>
         <image>https://img.upspace.ru/cars/belgee-smr.ru/new/Y4K86C2Z1TB953794/9/full.webp?v=e1fbdb2ba89b</image>
+        <image>https://img.upspace.ru/cars/belgee-smr.ru/new/Y4K86C2Z1TB953794/10/full.webp?v=247e7fb13bc4</image>
+        <image>https://img.upspace.ru/cars/belgee-smr.ru/new/Y4K86C2Z1TB953794/11/full.webp?v=ae8feb283be7</image>
       </images>
     </car>
     <car>
@@ -653,10 +657,10 @@
       <year>2026</year>
       <vin>Y4K86C2Z5TB951014</vin>
       <price>2699990</price>
-      <sale_price>2240000</sale_price>
+      <sale_price>2230000</sale_price>
       <currency>RUR</currency>
       <owners_number>Не было владельцев</owners_number>
-      <max_benefit>459990</max_benefit>
+      <max_benefit>469990</max_benefit>
       <color>серый</color>
       <body_type>Внедорожник</body_type>
       <run>1</run>
@@ -672,6 +676,8 @@
         <image>https://img.upspace.ru/cars/belgee-smr.ru/new/Y4K86C2Z5TB951014/7/full.webp?v=a42cc1875791</image>
         <image>https://img.upspace.ru/cars/belgee-smr.ru/new/Y4K86C2Z5TB951014/8/full.webp?v=a5c35f84c544</image>
         <image>https://img.upspace.ru/cars/belgee-smr.ru/new/Y4K86C2Z5TB951014/9/full.webp?v=6ed39ebd5389</image>
+        <image>https://img.upspace.ru/cars/belgee-smr.ru/new/Y4K86C2Z5TB951014/10/full.webp?v=ed62afb0fd9d</image>
+        <image>https://img.upspace.ru/cars/belgee-smr.ru/new/Y4K86C2Z5TB951014/11/full.webp?v=0caadb063395</image>
       </images>
     </car>
     <car>
@@ -682,10 +688,10 @@
       <year>2026</year>
       <vin>Y4K86C2Z6TB950356</vin>
       <price>2699990</price>
-      <sale_price>2240000</sale_price>
+      <sale_price>2230000</sale_price>
       <currency>RUR</currency>
       <owners_number>Не было владельцев</owners_number>
-      <max_benefit>459990</max_benefit>
+      <max_benefit>469990</max_benefit>
       <color>серый</color>
       <body_type>Внедорожник</body_type>
       <run>1</run>
@@ -701,6 +707,8 @@
         <image>https://img.upspace.ru/cars/belgee-smr.ru/new/Y4K86C2Z6TB950356/7/full.webp?v=0bdc2cea9e80</image>
         <image>https://img.upspace.ru/cars/belgee-smr.ru/new/Y4K86C2Z6TB950356/8/full.webp?v=77084cf7f924</image>
         <image>https://img.upspace.ru/cars/belgee-smr.ru/new/Y4K86C2Z6TB950356/9/full.webp?v=1d0e363b808f</image>
+        <image>https://img.upspace.ru/cars/belgee-smr.ru/new/Y4K86C2Z6TB950356/10/full.webp?v=59d934285863</image>
+        <image>https://img.upspace.ru/cars/belgee-smr.ru/new/Y4K86C2Z6TB950356/11/full.webp?v=b8d875f895bf</image>
       </images>
     </car>
     <car>
@@ -711,10 +719,10 @@
       <year>2026</year>
       <vin>Y4K86C2Z6TB950406</vin>
       <price>2699990</price>
-      <sale_price>2240000</sale_price>
+      <sale_price>2230000</sale_price>
       <currency>RUR</currency>
       <owners_number>Не было владельцев</owners_number>
-      <max_benefit>459990</max_benefit>
+      <max_benefit>469990</max_benefit>
       <color>серебряный</color>
       <availability>В наличии</availability>
       <body_type>Внедорожник</body_type>
@@ -1024,6 +1032,8 @@
         <image>https://img.upspace.ru/cars/belgee-smr.ru/new/Y4K86C2Z6TB950356/7/full.webp?v=0bdc2cea9e80</image>
         <image>https://img.upspace.ru/cars/belgee-smr.ru/new/Y4K86C2Z6TB950356/8/full.webp?v=77084cf7f924</image>
         <image>https://img.upspace.ru/cars/belgee-smr.ru/new/Y4K86C2Z6TB950356/9/full.webp?v=1d0e363b808f</image>
+        <image>https://img.upspace.ru/cars/belgee-smr.ru/new/Y4K86C2Z6TB950356/10/full.webp?v=59d934285863</image>
+        <image>https://img.upspace.ru/cars/belgee-smr.ru/new/Y4K86C2Z6TB950356/11/full.webp?v=b8d875f895bf</image>
       </images>
     </car>
     <car>
