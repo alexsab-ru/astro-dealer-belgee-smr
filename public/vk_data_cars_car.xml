@@ -94,7 +94,7 @@
       <color>белый</color>
       <availability>В наличии</availability>
       <body_type>Внедорожник</body_type>
-      <run>2</run>
+      <run>4</run>
       <description>Автомобиль Belgee X50+, Стиль, 1.5 AMT (147 л.с.), 2026 г., белый</description>
       <images>
         <image>https://img.upspace.ru/cars/belgee-smr.ru/new/Y4K8622Z2TB934651/0/full.webp?v=a40c24875ee3</image>
@@ -314,45 +314,6 @@
       </images>
     </car>
     <car>
-      <unique_id>Y4K8622Z6TB936161</unique_id>
-      <url>https://belgee-smr.ru/cars/belgee-x50-plus-15-amt-147-hp-style-white-2026/</url>
-      <mark_id>Belgee</mark_id>
-      <folder_id>X50+</folder_id>
-      <year>2026</year>
-      <vin>Y4K8622Z6TB936161</vin>
-      <price>2509990</price>
-      <sale_price>2070000</sale_price>
-      <currency>RUR</currency>
-      <owners_number>Не было владельцев</owners_number>
-      <max_benefit>439990</max_benefit>
-      <color>белый</color>
-      <availability>В наличии</availability>
-      <body_type>Внедорожник</body_type>
-      <run>2</run>
-      <description>Автомобиль Belgee X50+, Стиль, 1.5 AMT (147 л.с.), 2026 г., белый</description>
-      <images>
-        <image>https://img.upspace.ru/cars/belgee-smr.ru/new/Y4K8622Z6TB936161/0/full.webp?v=05b17478c5fa</image>
-        <image>https://img.upspace.ru/cars/belgee-smr.ru/new/Y4K8622Z6TB936161/1/full.webp?v=ed800edd7131</image>
-        <image>https://img.upspace.ru/cars/belgee-smr.ru/new/Y4K8622Z6TB936161/2/full.webp?v=5a7c3d056674</image>
-        <image>https://img.upspace.ru/cars/belgee-smr.ru/new/Y4K8622Z6TB936161/3/full.webp?v=4a9e5a1b4812</image>
-        <image>https://img.upspace.ru/cars/belgee-smr.ru/new/Y4K8622Z6TB936161/4/full.webp?v=044185dba449</image>
-        <image>https://img.upspace.ru/cars/belgee-smr.ru/new/Y4K8622Z6TB936161/5/full.webp?v=0bfe6f1dbf3e</image>
-        <image>https://img.upspace.ru/cars/belgee-smr.ru/new/Y4K8622Z6TB936161/6/full.webp?v=c1fec1dc6388</image>
-        <image>https://img.upspace.ru/cars/belgee-smr.ru/new/Y4K8622Z6TB936161/7/full.webp?v=d5d0a9fe3660</image>
-        <image>https://img.upspace.ru/cars/belgee-smr.ru/new/Y4K8622Z6TB936161/8/full.webp?v=d6ae08d97198</image>
-        <image>https://img.upspace.ru/cars/belgee-smr.ru/new/Y4K8622Z6TB936161/9/full.webp?v=e40014e51ba7</image>
-        <image>https://img.upspace.ru/cars/belgee-smr.ru/new/Y4K8622Z6TB936161/10/full.webp?v=6495082b142d</image>
-        <image>https://img.upspace.ru/cars/belgee-smr.ru/new/Y4K8622Z6TB936161/11/full.webp?v=8eca23fd85b4</image>
-        <image>https://img.upspace.ru/cars/belgee-smr.ru/new/Y4K8622Z6TB936161/12/full.webp?v=6116620e1a4a</image>
-        <image>https://img.upspace.ru/cars/belgee-smr.ru/new/Y4K8622Z6TB936161/13/full.webp?v=1ecfc6b76fb5</image>
-        <image>https://img.upspace.ru/cars/belgee-smr.ru/new/Y4K8622Z6TB936161/14/full.webp?v=1f9506323ff4</image>
-        <image>https://img.upspace.ru/cars/belgee-smr.ru/new/Y4K8622Z6TB936161/15/full.webp?v=50f3faa65206</image>
-        <image>https://img.upspace.ru/cars/belgee-smr.ru/new/Y4K8622Z6TB936161/16/full.webp?v=2a05f630c536</image>
-        <image>https://img.upspace.ru/cars/belgee-smr.ru/new/Y4K8622Z6TB936161/17/full.webp?v=bb1c0615186d</image>
-        <image>https://img.upspace.ru/cars/belgee-smr.ru/new/Y4K8622Z6TB936161/18/full.webp?v=46e6f2d39519</image>
-      </images>
-    </car>
-    <car>
       <unique_id>Y4K8622Z7TB936203</unique_id>
       <url>https://belgee-smr.ru/cars/belgee-x50-plus-15-amt-147-hp-style-white-2026/</url>
       <mark_id>Belgee</mark_id>
@@ -525,7 +486,7 @@
       <color>белый</color>
       <availability>В наличии</availability>
       <body_type>Внедорожник</body_type>
-      <run>2</run>
+      <run>5</run>
       <description>Автомобиль Belgee X50+, Престиж, 1.5 AMT (147 л.с.), 2026 г., белый</description>
       <images>
         <image>https://img.upspace.ru/cars/belgee-smr.ru/new/Y4K8622Z9TB940561/0/full.webp?v=d567d5a0473d</image>
@@ -600,8 +561,9 @@
       <owners_number>Не было владельцев</owners_number>
       <max_benefit>489990</max_benefit>
       <color>серый</color>
+      <availability>В наличии</availability>
       <body_type>Внедорожник</body_type>
-      <run>1</run>
+      <run>2</run>
       <description>Автомобиль Belgee X50+, Стиль, 1.5 AMT (147 л.с.), 2026 г., серый</description>
       <images>
         <image>https://img.upspace.ru/cars/belgee-smr.ru/new/Y4K86C2Z1TB953794/0/full.webp?v=4379d7e4ddc6</image>
@@ -713,8 +675,9 @@
       <owners_number>Не было владельцев</owners_number>
       <max_benefit>469990</max_benefit>
       <color>серый</color>
+      <availability>В наличии</availability>
       <body_type>Внедорожник</body_type>
-      <run>1</run>
+      <run>2</run>
       <description>Автомобиль Belgee X50+, Престиж, 1.5 AMT (147 л.с.), 2026 г., серый</description>
       <images>
         <image>https://img.upspace.ru/cars/belgee-smr.ru/new/Y4K86C2Z5TB951014/0/full.webp?v=d78d95a7f29a</image>
@@ -751,8 +714,9 @@
       <owners_number>Не было владельцев</owners_number>
       <max_benefit>469990</max_benefit>
       <color>серый</color>
+      <availability>В наличии</availability>
       <body_type>Внедорожник</body_type>
-      <run>1</run>
+      <run>2</run>
       <description>Автомобиль Belgee X50+, Престиж, 1.5 AMT (147 л.с.), 2026 г., серый</description>
       <images>
         <image>https://img.upspace.ru/cars/belgee-smr.ru/new/Y4K86C2Z6TB950356/0/full.webp?v=02eed82feb7d</image>
@@ -791,7 +755,7 @@
       <color>серебряный</color>
       <availability>В наличии</availability>
       <body_type>Внедорожник</body_type>
-      <run>2</run>
+      <run>3</run>
       <description>Автомобиль Belgee X50+, Престиж, 1.5 AMT (147 л.с.), 2026 г., серебряный</description>
       <images>
         <image>https://img.upspace.ru/cars/belgee-smr.ru/new/Y4K86C2Z6TB950406/0/full.webp?v=fdb7eca2e98b</image>
