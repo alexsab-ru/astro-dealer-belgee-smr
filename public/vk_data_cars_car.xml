@@ -1211,8 +1211,9 @@
       <owners_number>Не было владельцев</owners_number>
       <max_benefit>489990</max_benefit>
       <color>белый</color>
+      <availability>В наличии</availability>
       <body_type>Внедорожник</body_type>
-      <run>1</run>
+      <run>2</run>
       <description>Автомобиль Belgee X50+, Стиль, 1.5 AMT (147 л.с.), 2026 г., белый</description>
       <images>
         <image>https://img.upspace.ru/cars/belgee-smr.ru/new/Y4K86C2Z1TB953889/0/full.webp?v=5a3d92e70e63</image>
@@ -1523,8 +1524,9 @@
       <owners_number>Не было владельцев</owners_number>
       <max_benefit>489990</max_benefit>
       <color>белый</color>
+      <availability>В наличии</availability>
       <body_type>Внедорожник</body_type>
-      <run>1</run>
+      <run>2</run>
       <description>Автомобиль Belgee X50+, Стиль, 1.5 AMT (147 л.с.), 2026 г., белый</description>
       <images>
         <image>https://img.upspace.ru/cars/belgee-smr.ru/new/Y4K86C2Z5TB953880/0/full.webp?v=d2cbb24b003d</image>
@@ -1601,8 +1603,9 @@
       <owners_number>Не было владельцев</owners_number>
       <max_benefit>469990</max_benefit>
       <color>белый</color>
+      <availability>В наличии</availability>
       <body_type>Внедорожник</body_type>
-      <run>1</run>
+      <run>2</run>
       <description>Автомобиль Belgee X50+, Престиж, 1.5 AMT (147 л.с.), 2026 г., белый</description>
       <images>
         <image>https://img.upspace.ru/cars/belgee-smr.ru/new/Y4K86C2Z5VB900597/0/full.webp?v=f68c0dbc571b</image>
@@ -1830,8 +1833,9 @@
       <currency>RUR</currency>
       <owners_number>Не было владельцев</owners_number>
       <max_benefit>469990</max_benefit>
+      <availability>В наличии</availability>
       <body_type>Внедорожник</body_type>
-      <run>1</run>
+      <run>2</run>
       <description>Автомобиль Belgee X50+, Престиж, 1.5 AMT (147 л.с.), 2026 г.</description>
       <images>
         <image>https://img.upspace.ru/cars/belgee-smr.ru/new/Y4K86C2Z7VB900424/0/full.webp?v=77d786edb02a</image>
@@ -2050,8 +2054,9 @@
       <owners_number>Не было владельцев</owners_number>
       <max_benefit>425990</max_benefit>
       <color>белый</color>
+      <availability>В наличии</availability>
       <body_type>Внедорожник</body_type>
-      <run>1</run>
+      <run>2</run>
       <description>Автомобиль Belgee X70, I Рестайлинг, Стиль, 1.5 AT (150 л.с.), 2026 г., белый</description>
       <images>
         <image>https://img.upspace.ru/cars/belgee-smr.ru/new/Y4K8722Z6TB322482/0/full.webp?v=245732b1f663</image>
@@ -2085,8 +2090,9 @@
       <owners_number>Не было владельцев</owners_number>
       <max_benefit>425990</max_benefit>
       <color>черный</color>
+      <availability>В наличии</availability>
       <body_type>Внедорожник</body_type>
-      <run>1</run>
+      <run>2</run>
       <description>Автомобиль Belgee X70, I Рестайлинг, Стиль, 1.5 AT (150 л.с.), 2026 г., черный</description>
       <images>
         <image>https://img.upspace.ru/cars/belgee-smr.ru/new/Y4K8722Z6VB300632/0/full.webp?v=74a4544821b3</image>

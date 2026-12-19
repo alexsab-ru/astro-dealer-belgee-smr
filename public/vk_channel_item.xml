@@ -765,12 +765,12 @@
     <description>Автомобиль Belgee X50+, Стиль, 1.5 AMT (147 л.с.), 2026 г.</description>
     <exterior_color>Белый</exterior_color>
     <mileage>
-      <value>1</value>
+      <value>2</value>
       <unit>KM</unit>
     </mileage>
     <body_style>suv</body_style>
     <vin>Y4K86C2Z1TB953889</vin>
-    <availability>на заказ</availability>
+    <availability>в наличии</availability>
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
@@ -957,12 +957,12 @@
     <description>Автомобиль Belgee X50+, Стиль, 1.5 AMT (147 л.с.), 2026 г.</description>
     <exterior_color>Белый</exterior_color>
     <mileage>
-      <value>1</value>
+      <value>2</value>
       <unit>KM</unit>
     </mileage>
     <body_style>suv</body_style>
     <vin>Y4K86C2Z5TB953880</vin>
-    <availability>на заказ</availability>
+    <availability>в наличии</availability>
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
@@ -1005,12 +1005,12 @@
     <description>Автомобиль Belgee X50+, Престиж, 1.5 AMT (147 л.с.), 2026 г.</description>
     <exterior_color>Белый</exterior_color>
     <mileage>
-      <value>1</value>
+      <value>2</value>
       <unit>KM</unit>
     </mileage>
     <body_style>suv</body_style>
     <vin>Y4K86C2Z5VB900597</vin>
-    <availability>на заказ</availability>
+    <availability>в наличии</availability>
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
@@ -1149,12 +1149,12 @@
     <description>Автомобиль Belgee X50+, Престиж, 1.5 AMT (147 л.с.), 2026 г.</description>
     <exterior_color>Ярко-алый</exterior_color>
     <mileage>
-      <value>1</value>
+      <value>2</value>
       <unit>KM</unit>
     </mileage>
     <body_style>suv</body_style>
     <vin>Y4K86C2Z7VB900424</vin>
-    <availability>на заказ</availability>
+    <availability>в наличии</availability>
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
@@ -1293,12 +1293,12 @@
     <description>Автомобиль Belgee X70, I Рестайлинг, Стиль, 1.5 AT (150 л.с.), 2026 г.</description>
     <exterior_color>Белый</exterior_color>
     <mileage>
-      <value>1</value>
+      <value>2</value>
       <unit>KM</unit>
     </mileage>
     <body_style>suv</body_style>
     <vin>Y4K8722Z6TB322482</vin>
-    <availability>на заказ</availability>
+    <availability>в наличии</availability>
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
@@ -1317,12 +1317,12 @@
     <description>Автомобиль Belgee X70, I Рестайлинг, Стиль, 1.5 AT (150 л.с.), 2026 г.</description>
     <exterior_color>Черный</exterior_color>
     <mileage>
-      <value>1</value>
+      <value>2</value>
       <unit>KM</unit>
     </mileage>
     <body_style>suv</body_style>
     <vin>Y4K8722Z6VB300632</vin>
-    <availability>на заказ</availability>
+    <availability>в наличии</availability>
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
