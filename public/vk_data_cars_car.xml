@@ -1123,44 +1123,6 @@
       </images>
     </car>
     <car>
-      <unique_id>Y4K86C2Z0VB900605</unique_id>
-      <url>https://belgee-smr.ru/cars/belgee-x50-plus-15-amt-147-hp-prestige-white-2026/</url>
-      <mark_id>Belgee</mark_id>
-      <folder_id>X50+</folder_id>
-      <year>2026</year>
-      <vin>Y4K86C2Z0VB900605</vin>
-      <price>2699990</price>
-      <sale_price>2230000</sale_price>
-      <currency>RUR</currency>
-      <owners_number>Не было владельцев</owners_number>
-      <max_benefit>469990</max_benefit>
-      <color>белый</color>
-      <availability>В наличии</availability>
-      <body_type>Внедорожник</body_type>
-      <run>2</run>
-      <description>Автомобиль Belgee X50+, Престиж, 1.5 AMT (147 л.с.), 2026 г., белый</description>
-      <images>
-        <image>https://img.upspace.ru/cars/belgee-smr.ru/new/Y4K86C2Z0VB900605/0/full.webp?v=8fc810dfae0e</image>
-        <image>https://img.upspace.ru/cars/belgee-smr.ru/new/Y4K86C2Z0VB900605/1/full.webp?v=cffdceb7e4e9</image>
-        <image>https://img.upspace.ru/cars/belgee-smr.ru/new/Y4K86C2Z0VB900605/2/full.webp?v=b589022d2201</image>
-        <image>https://img.upspace.ru/cars/belgee-smr.ru/new/Y4K86C2Z0VB900605/3/full.webp?v=2a30691db9f9</image>
-        <image>https://img.upspace.ru/cars/belgee-smr.ru/new/Y4K86C2Z0VB900605/4/full.webp?v=f6be11eb8ec3</image>
-        <image>https://img.upspace.ru/cars/belgee-smr.ru/new/Y4K86C2Z0VB900605/5/full.webp?v=2d10bf9dea9c</image>
-        <image>https://img.upspace.ru/cars/belgee-smr.ru/new/Y4K86C2Z0VB900605/6/full.webp?v=58d13e1c1040</image>
-        <image>https://img.upspace.ru/cars/belgee-smr.ru/new/Y4K86C2Z0VB900605/7/full.webp?v=a1af1feced2c</image>
-        <image>https://img.upspace.ru/cars/belgee-smr.ru/new/Y4K86C2Z0VB900605/8/full.webp?v=c6f226e0a67b</image>
-        <image>https://img.upspace.ru/cars/belgee-smr.ru/new/Y4K86C2Z0VB900605/9/full.webp?v=43d065de9632</image>
-        <image>https://img.upspace.ru/cars/belgee-smr.ru/new/Y4K86C2Z0VB900605/10/full.webp?v=0596313f8dec</image>
-        <image>https://img.upspace.ru/cars/belgee-smr.ru/new/Y4K86C2Z0VB900605/11/full.webp?v=5d9daadf1c6a</image>
-        <image>https://img.upspace.ru/cars/belgee-smr.ru/new/Y4K86C2Z0VB900605/12/full.webp?v=1cd14a3036d9</image>
-        <image>https://img.upspace.ru/cars/belgee-smr.ru/new/Y4K86C2Z0VB900605/13/full.webp?v=be4ee225fff9</image>
-        <image>https://img.upspace.ru/cars/belgee-smr.ru/new/Y4K86C2Z0VB900605/14/full.webp?v=44a20bffe957</image>
-        <image>https://img.upspace.ru/cars/belgee-smr.ru/new/Y4K86C2Z0VB900605/15/full.webp?v=873c8634319f</image>
-        <image>https://img.upspace.ru/cars/belgee-smr.ru/new/Y4K86C2Z0VB900605/16/full.webp?v=60383b2f40c5</image>
-        <image>https://img.upspace.ru/cars/belgee-smr.ru/new/Y4K86C2Z0VB900605/17/full.webp?v=71d6b7387ef8</image>
-      </images>
-    </car>
-    <car>
       <unique_id>Y4K86C2Z0VB903178</unique_id>
       <url>https://belgee-smr.ru/cars/belgee-x50-plus-15-amt-147-hp-prestige-silver-2026/</url>
       <mark_id>Belgee</mark_id>
@@ -1330,8 +1292,9 @@
       <owners_number>Не было владельцев</owners_number>
       <max_benefit>489990</max_benefit>
       <color>серый</color>
+      <availability>В наличии</availability>
       <body_type>Внедорожник</body_type>
-      <run>1</run>
+      <run>2</run>
       <description>Автомобиль Belgee X50+, Стиль, 1.5 AMT (147 л.с.), 2026 г., серый</description>
       <images>
         <image>https://img.upspace.ru/cars/belgee-smr.ru/new/Y4K86C2Z1VB900239/0/full.webp?v=45bbcaf74b47</image>
@@ -1408,8 +1371,9 @@
       <owners_number>Не было владельцев</owners_number>
       <max_benefit>469990</max_benefit>
       <color>серый</color>
+      <availability>В наличии</availability>
       <body_type>Внедорожник</body_type>
-      <run>1</run>
+      <run>2</run>
       <description>Автомобиль Belgee X50+, Престиж, 1.5 AMT (147 л.с.), 2026 г., серый</description>
       <images>
         <image>https://img.upspace.ru/cars/belgee-smr.ru/new/Y4K86C2Z2VB900461/0/full.webp?v=6d62c856ebf3</image>
@@ -1537,6 +1501,8 @@
         <image>https://img.upspace.ru/cars/belgee-smr.ru/new/Y4K86C2Z3VB904213/5/full.webp?v=488b71031b44</image>
         <image>https://img.upspace.ru/cars/belgee-smr.ru/new/Y4K86C2Z3VB904213/6/full.webp?v=31a2762fc8ae</image>
         <image>https://img.upspace.ru/cars/belgee-smr.ru/new/Y4K86C2Z3VB904213/7/full.webp?v=6750c5c7e331</image>
+        <image>https://img.upspace.ru/cars/belgee-smr.ru/new/Y4K86C2Z3VB904213/8/full.webp?v=a6f2909215c8</image>
+        <image>https://img.upspace.ru/cars/belgee-smr.ru/new/Y4K86C2Z3VB904213/9/full.webp?v=51a0f5a3b9cb</image>
       </images>
     </car>
     <car>
@@ -1681,6 +1647,8 @@
         <image>https://img.upspace.ru/cars/belgee-smr.ru/new/Y4K86C2Z5VB901720/5/full.webp?v=faf2717e45d8</image>
         <image>https://img.upspace.ru/cars/belgee-smr.ru/new/Y4K86C2Z5VB901720/6/full.webp?v=2696979e7f54</image>
         <image>https://img.upspace.ru/cars/belgee-smr.ru/new/Y4K86C2Z5VB901720/7/full.webp?v=43e0bc151b87</image>
+        <image>https://img.upspace.ru/cars/belgee-smr.ru/new/Y4K86C2Z5VB901720/8/full.webp?v=c9e219cb2cb2</image>
+        <image>https://img.upspace.ru/cars/belgee-smr.ru/new/Y4K86C2Z5VB901720/9/full.webp?v=c0673ea7b208</image>
       </images>
     </car>
     <car>
@@ -1900,6 +1868,8 @@
         <image>https://img.upspace.ru/cars/belgee-smr.ru/new/Y4K86C2Z8VB904191/5/full.webp?v=ac70b2fcec86</image>
         <image>https://img.upspace.ru/cars/belgee-smr.ru/new/Y4K86C2Z8VB904191/6/full.webp?v=42fdb6730c65</image>
         <image>https://img.upspace.ru/cars/belgee-smr.ru/new/Y4K86C2Z8VB904191/7/full.webp?v=249b64ceab1e</image>
+        <image>https://img.upspace.ru/cars/belgee-smr.ru/new/Y4K86C2Z8VB904191/8/full.webp?v=d16f0ad5c746</image>
+        <image>https://img.upspace.ru/cars/belgee-smr.ru/new/Y4K86C2Z8VB904191/9/full.webp?v=d36d73030073</image>
       </images>
     </car>
     <car>
@@ -2003,6 +1973,8 @@
         <image>https://img.upspace.ru/cars/belgee-smr.ru/new/Y4K8722D0TB320571/5/full.webp?v=d9a765b392b0</image>
         <image>https://img.upspace.ru/cars/belgee-smr.ru/new/Y4K8722D0TB320571/6/full.webp?v=5bb7ec1c1d16</image>
         <image>https://img.upspace.ru/cars/belgee-smr.ru/new/Y4K8722D0TB320571/7/full.webp?v=a34c134198d5</image>
+        <image>https://img.upspace.ru/cars/belgee-smr.ru/new/Y4K8722D0TB320571/8/full.webp?v=318dfd64532f</image>
+        <image>https://img.upspace.ru/cars/belgee-smr.ru/new/Y4K8722D0TB320571/9/full.webp?v=f52cb9d5829b</image>
       </images>
     </car>
     <car>
@@ -2056,8 +2028,9 @@
       <owners_number>Не было владельцев</owners_number>
       <max_benefit>425990</max_benefit>
       <color>белый</color>
+      <availability>В наличии</availability>
       <body_type>Внедорожник</body_type>
-      <run>1</run>
+      <run>2</run>
       <description>Автомобиль Belgee X70, I Рестайлинг, Стиль, 1.5 AT (150 л.с.), 2026 г., белый</description>
       <images>
         <image>https://img.upspace.ru/cars/belgee-smr.ru/new/Y4K8722Z1VB300862/0/full.webp?v=a3a4acd371d5</image>
@@ -2130,8 +2103,9 @@
       <owners_number>Не было владельцев</owners_number>
       <max_benefit>425990</max_benefit>
       <color>белый</color>
+      <availability>В наличии</availability>
       <body_type>Внедорожник</body_type>
-      <run>1</run>
+      <run>2</run>
       <description>Автомобиль Belgee X70, I Рестайлинг, Стиль, 1.5 AT (150 л.с.), 2026 г., белый</description>
       <images>
         <image>https://img.upspace.ru/cars/belgee-smr.ru/new/Y4K8722Z2VB300871/0/full.webp?v=f2247de31c95</image>
@@ -2178,6 +2152,8 @@
         <image>https://img.upspace.ru/cars/belgee-smr.ru/new/Y4K8722Z4TB322190/5/full.webp?v=23d4f65ace85</image>
         <image>https://img.upspace.ru/cars/belgee-smr.ru/new/Y4K8722Z4TB322190/6/full.webp?v=10ca5cc83183</image>
         <image>https://img.upspace.ru/cars/belgee-smr.ru/new/Y4K8722Z4TB322190/7/full.webp?v=c4cdaa37c609</image>
+        <image>https://img.upspace.ru/cars/belgee-smr.ru/new/Y4K8722Z4TB322190/8/full.webp?v=1f85b36e3805</image>
+        <image>https://img.upspace.ru/cars/belgee-smr.ru/new/Y4K8722Z4TB322190/9/full.webp?v=1d36eb005988</image>
       </images>
     </car>
     <car>
@@ -2349,6 +2325,8 @@
         <image>https://img.upspace.ru/cars/belgee-smr.ru/new/Y4K8824Z6VB200458/5/full.webp?v=faeead206fae</image>
         <image>https://img.upspace.ru/cars/belgee-smr.ru/new/Y4K8824Z6VB200458/6/full.webp?v=acaf1e03df99</image>
         <image>https://img.upspace.ru/cars/belgee-smr.ru/new/Y4K8824Z6VB200458/7/full.webp?v=2ae2d6aa7a1f</image>
+        <image>https://img.upspace.ru/cars/belgee-smr.ru/new/Y4K8824Z6VB200458/8/full.webp?v=9492cae5440b</image>
+        <image>https://img.upspace.ru/cars/belgee-smr.ru/new/Y4K8824Z6VB200458/9/full.webp?v=5ee0b0ffd13d</image>
       </images>
     </car>
   </cars>
